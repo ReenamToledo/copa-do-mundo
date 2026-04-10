@@ -1,0 +1,22 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(40, 40, 40);
+    color: white;
+    font-family: sans-serif;
+}
+
+.cadastro {
+    padding-top: 50px;
+    border: solid red;
+}
+
+
+.cadastrar {
+    border: solid blue;
+    width: 2000px; height: 500px;
+    color: white;
+    text-decoration: none;
+}
